@@ -1,0 +1,30 @@
+aid: city-scope-co-uk
+name: City Scope Data API
+description: 'City Scope Data API is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/city-scope-co-uk/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-23'
+modified: '2026-12-23'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://www.city-scope.co.uk/data
+- type: Documentation
+  url: https://www.city-scope.co.uk/data/docs
+x-submission-notes: 'OWNER SUBMISSION. UK planning applications and decisions from every Scottish council,
+  all of London and other English councils, in one JSON format. OpenAPI definition: https://api.city-scope.co.uk/v1/openapi.json.
+  The key cs_demo answers from a 200-record sample with no account. There is also an MCP server at https:/'
+x-submission-probe: 2026-12-23 root 403 4576 0 -> www.city-scope.co.uk/; invented path 403; /openapi.json
+  403; /llms.txt 403
