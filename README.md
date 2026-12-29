@@ -66,7 +66,7 @@
 
 City Scope provides a unified API delivering UK planning applications and decisions from every Scottish council, all of London and numerous English councils in a clean, searchable JSON format. Users can query by address, postcode, reference, date, status, or location, accessing detailed records including application details, outcomes, documents, and council information. The service offers tiered pricing plans for developers, proptech products, and public sector users, with a free tier for limited access and paid plans for higher volume and commercial use.
 
-**Areas:** planning data · API · property · proptech · government data
+**Areas:** Planning Data · Property · PropTech · Government Data · Planning · API · Data · Government · Proptech
 
 ## City Scope Data API on APIs.io
 
@@ -120,39 +120,47 @@ Authentication, trust centre, and vulnerability disclosure.
 - [City Scope Data API Authentication](https://apis.io/security/city-scope-co-uk/city-scope-co-uk-authentication/)
 - [City Scope Data API Domain Security](https://apis.io/security/city-scope-co-uk/city-scope-co-uk-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [City Scope Data API Plans Pricing](https://apis.io/plans/city-scope-co-uk/city-scope-co-uk-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.city-scope.co.uk/data)
 - [Documentation](https://www.city-scope.co.uk/data/docs)
+- [Pricing](https://www.city-scope.co.uk/data#pricing)
+- [Sign up](https://www.city-scope.co.uk/data#keys)
 - [Blog](https://www.city-scope.co.uk/blog)
-- [Terms of service](https://www.city-scope.co.uk/terms)
+- [Terms of service](https://www.city-scope.co.uk/data/terms)
 - [Privacy policy](https://www.city-scope.co.uk/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 46.6** — developing · rubric 0.30.0 · scored 2026-12-23
+**Kin Score 49.0** — developing · rubric 0.30.0 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
 | Discoverability | 85.7 |
-| Contract quality | 67.2 |
-| Contract governance | 79.1 |
+| Contract quality | 70.2 |
+| Contract governance | 22.0 |
 | Operational transparency | 7.1 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 17.0 |
+| Access clarity | 59.1 |
 
-**Agent readiness 39.1** — agent-ready (gated down from agent-native)
+**Agent readiness 36.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
@@ -161,7 +169,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | yes |
 | Consent Identity | signal |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
